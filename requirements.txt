@@ -1,0 +1,15 @@
+# Simplified Daily Standup Generator Requirements
+
+# Core Python libraries (all built-in, no external dependencies needed!)
+# - json
+# - os
+# - datetime
+# - typing
+# - argparse
+
+# No external dependencies required for basic functionality!
+# The simplified version uses only Python standard library.
+
+# Optional dependencies for future enhancements:
+# requests>=2.28.0  # For future direct API integration (not needed with MCP)
+# python-dotenv>=1.0.0  # For environment variable management (optional)

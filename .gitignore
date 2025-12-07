@@ -1,0 +1,4 @@
+*.exe
+reports/
+__pycache__/
+*.csv

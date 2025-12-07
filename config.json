@@ -1,0 +1,32 @@
+{
+  "atlassian": {
+    "site_url": "https://hammambenyounes.atlassian.net",
+    "jira": {
+      "projects": ["ET"],
+      "default_filters": {
+        "my_issues": "assignee = currentUser() ORDER BY updated DESC",
+        "recent_updates": "assignee = currentUser() AND updated >= -{days}d ORDER BY updated DESC",
+        "in_progress": "assignee = currentUser() AND status = 'In Progress' ORDER BY priority DESC"
+      }
+    },
+    "confluence": {
+      "spaces": ["ES"],
+      "default_filters": {
+        "my_updates": "contributor = currentUser() AND lastModified >= -{days}d ORDER BY lastModified DESC"
+      }
+    }
+  },
+  "report": {
+    "default_user_name": "Team Member",
+    "default_days_back": 1,
+    "max_issues_per_category": 5,
+    "max_confluence_pages": 3,
+    "include_statistics": true,
+    "include_quick_links": true
+  },
+  "output": {
+    "default_save_location": "./reports",
+    "filename_format": "standup_{date}_{user}",
+    "formats": ["markdown", "slack"]
+  }
+}
